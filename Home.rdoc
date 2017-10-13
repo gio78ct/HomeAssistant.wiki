@@ -1,0 +1,14 @@
+## Espressioni utili
+
+Nelle automazioni, per testare se viene attivata la "action":
+
+action:
+  service: notify.notify
+  data:
+    message: "The sun is {% if is_state('sun.sun', 'above_horizon') %}up{% else %}down{% endif %}!"
+    title: "PROVA"
+
+{
+  "message": "The sun is {% if is_state('sun.sun', 'above_horizon') %}up{% else %}down{% endif %}!"
+}
+

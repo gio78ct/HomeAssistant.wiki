@@ -13,6 +13,8 @@ action:
 }
 
 In alternativa, si può usare la "persistent notification"
+
+
 action:
   service: persistent_notification.create
   data:

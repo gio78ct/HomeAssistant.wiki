@@ -12,10 +12,10 @@ action:
   "message": "The sun is {% if is_state('sun.sun', 'above_horizon') %}up{% else %}down{% endif %}!"
 }
 
-In alternativa, si può usare la "persistent notification"
+In alternativa, si può usare la "persistent notification":
 
-(({action:
+action:
   service: persistent_notification.create
   data:
     message: "Your message goes here"
-    title: "Custom subject"}))
+    title: "Custom subject"
